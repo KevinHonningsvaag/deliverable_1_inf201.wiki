@@ -1,6 +1,6 @@
 Welcome to the deliverable_1_inf201 wiki!
 
-Here is the text explaining the tasks:) or if you prefer a link 
+Here is the text explaining the tasks:)
 
 INF201 - Deliverable 1
 For this deliverable you will be working with weather data from the The Norwegian Meteorological Institute.
